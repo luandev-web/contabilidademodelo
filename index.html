@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excelência Contábil - Escritório de contabilidade com soluções completas para sua empresa. Assessoria contábil, fiscal, trabalhista e consultoria empresarial.">
+    <title>Excelência Contábil | Escritório de Contabilidade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVBAR ========== -->
+    <header id="header" class="header">
+        <div class="container header__inner">
+            <a href="#hero" class="logo">
+                <span class="logo__icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <rect x="2" y="2" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 28V12h4l4 8 4-8h4v16h-4V19l-4 7-4-7v9h-4z" fill="currentColor"/>
+                    </svg>
+                </span>
+                <div class="logo__text">
+                    <span class="logo__name">Excelência</span>
+                    <span class="logo__sub">Contábil</span>
+                </div>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link active">Início</a></li>
+                    <li><a href="#about" class="nav__link">Sobre Nós</a></li>
+                    <li><a href="#services" class="nav__link">Serviços</a></li>
+                    <li><a href="#why-us" class="nav__link">Diferenciais</a></li>
+                    <li><a href="#process" class="nav__link">Como Funciona</a></li>
+                    <li><a href="#numbers" class="nav__link">Números</a></li>
+                    <li><a href="#testimonials" class="nav__link">Depoimentos</a></li>
+                    <li><a href="#blog" class="nav__link">Blog</a></li>
+                    <li><a href="#faq" class="nav__link">FAQ</a></li>
+                    <li><a href="#contact" class="nav__link">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn--primary header__cta">Fale Conosco</a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== 1. HERO ========== -->
+    <section id="hero" class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__particles" id="particles"></div>
+        <div class="container hero__content">
+            <span class="hero__badge">Escritório de Contabilidade</span>
+            <h1 class="hero__title">A contabilidade da sua empresa de um jeito <span class="text-gradient">simples e eficiente.</span></h1>
+            <p class="hero__subtitle">Soluções contábeis completas, personalizadas e estratégicas para impulsionar o crescimento do seu negócio com segurança e excelência.</p>
+            <div class="hero__actions">
+                <a href="#services" class="btn btn--primary btn--lg">Conheça Nossos Serviços</a>
+                <a href="#contact" class="btn btn--outline btn--lg">Abrir Minha Empresa</a>
+            </div>
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="25">0</span><span class="hero__stat-plus">+</span>
+                    <span class="hero__stat-label">Anos de Experiência</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="2500">0</span><span class="hero__stat-plus">+</span>
+                    <span class="hero__stat-label">Clientes Atendidos</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-plus">%</span>
+                    <span class="hero__stat-label">Satisfação dos Clientes</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="hero__scroll">
+            <span>Saiba Mais</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+    </section>
+
+    <!-- ========== 2. SOBRE NÓS ========== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__image-wrapper" data-animate="fade-right">
+                    <div class="about__image">
+                        <div class="about__image-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 14l2-2 3 3 4-5"/><circle cx="8" cy="8" r="1.5"/></svg>
+                            <span>Nosso Escritório</span>
+                        </div>
+                    </div>
+                    <div class="about__experience-badge">
+                        <span class="about__experience-number">25+</span>
+                        <span class="about__experience-text">Anos de<br>Experiência</span>
+                    </div>
+                </div>
+                <div class="about__content" data-animate="fade-left">
+                    <span class="section__label">Sobre Nós</span>
+                    <h2 class="section__title">Excelência e compromisso com o seu sucesso</h2>
+                    <p class="about__text">Somos um escritório de contabilidade com mais de 25 anos de atuação no mercado, dedicados a oferecer soluções contábeis inovadoras e personalizadas. Nosso propósito vai além dos números: queremos ser o parceiro estratégico que impulsiona o crescimento do seu negócio.</p>
+                    <p class="about__text">Com uma equipe altamente qualificada e em constante atualização, atendemos empresas de todos os portes e segmentos, garantindo conformidade fiscal, otimização tributária e gestão financeira eficiente.</p>
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <h4>Missão</h4>
+                                <p>Oferecer soluções contábeis de excelência, impulsionando o crescimento sustentável dos nossos clientes.</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                            </div>
+                            <div>
+                                <h4>Visão</h4>
+                                <p>Ser referência nacional em contabilidade, reconhecidos pela inovação e qualidade dos serviços.</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Valores</h4>
+                                <p>Ética, transparência, comprometimento, inovação e excelência em tudo que fazemos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 3. SERVIÇOS ========== -->
+    <section id="services" class="services section section--dark">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Nossos Serviços</span>
+                <h2 class="section__title">Soluções completas para o seu negócio</h2>
+                <p class="section__desc">Prestamos serviços contábeis com excelência e dedicação, proporcionando soluções modernas e racionais para nossos clientes.</p>
+            </div>
+            <div class="services__grid" data-animate="fade-up">
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/><path d="M14 13l2 2 4-4"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Assessoria Contábil</h3>
+                    <p class="service-card__desc">Escrituração contábil completa, balanços, demonstrações financeiras e relatórios gerenciais para tomada de decisões estratégicas.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Consultoria Tributária</h3>
+                    <p class="service-card__desc">Planejamento tributário estratégico, análise de enquadramento fiscal e recuperação de créditos tributários para economia real.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Departamento Pessoal</h3>
+                    <p class="service-card__desc">Folha de pagamento, admissões, rescisões, férias, eSocial e toda rotina trabalhista com agilidade e conformidade legal.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Assessoria Fiscal</h3>
+                    <p class="service-card__desc">Apuração de impostos, obrigações acessórias, SPED, EFD e acompanhamento de toda legislação fiscal vigente.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Abertura de Empresas</h3>
+                    <p class="service-card__desc">Constituição societária, registro em órgãos competentes, alvarás, licenças e todo suporte para iniciar seu negócio.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Gestão Financeira</h3>
+                    <p class="service-card__desc">Controle de fluxo de caixa, análise de indicadores financeiros, orçamento empresarial e relatórios para decisões estratégicas.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Contabilidade Digital</h3>
+                    <p class="service-card__desc">Plataforma online para acompanhamento em tempo real, documentos digitais, dashboards e comunicação ágil com nosso time.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3 class="service-card__title">Compliance & Auditoria</h3>
+                    <p class="service-card__desc">Auditoria interna, compliance empresarial, gestão de riscos e adequação às normas regulatórias do seu segmento.</p>
+                    <a href="#contact" class="service-card__link">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 4. POR QUE NOS ESCOLHER / DIFERENCIAIS ========== -->
+    <section id="why-us" class="why-us section">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Diferenciais</span>
+                <h2 class="section__title">Por que escolher a Excelência Contábil?</h2>
+                <p class="section__desc">Combinamos experiência, tecnologia e atendimento humanizado para entregar resultados excepcionais.</p>
+            </div>
+            <div class="why-us__grid" data-animate="fade-up">
+                <div class="why-card">
+                    <div class="why-card__number">01</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Agilidade e Eficiência</h3>
+                    <p class="why-card__desc">Processos otimizados e equipe dedicada para entregar resultados com rapidez e precisão.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__number">02</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Segurança e Confiança</h3>
+                    <p class="why-card__desc">Dados protegidos, sigilo absoluto e total conformidade com a legislação vigente.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__number">03</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Atendimento Humanizado</h3>
+                    <p class="why-card__desc">Cada cliente é único. Oferecemos atendimento personalizado e próximo, entendendo suas reais necessidades.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__number">04</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Equipe Especializada</h3>
+                    <p class="why-card__desc">Profissionais com formação sólida e em constante atualização sobre as mudanças legislativas.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__number">05</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Tecnologia de Ponta</h3>
+                    <p class="why-card__desc">Plataformas digitais modernas para acompanhamento em tempo real e comunicação ágil.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__number">06</div>
+                    <div class="why-card__icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3 class="why-card__title">Soluções Sob Medida</h3>
+                    <p class="why-card__desc">Serviços adaptados à realidade e ao porte da sua empresa, com foco em resultados concretos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 5. COMO FUNCIONA / PROCESSO ========== -->
+    <section id="process" class="process section section--accent">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Como Funciona</span>
+                <h2 class="section__title">Processo simples e transparente</h2>
+                <p class="section__desc">Em apenas 4 passos, sua empresa estará em boas mãos. Conheça nosso processo de trabalho.</p>
+            </div>
+            <div class="process__timeline" data-animate="fade-up">
+                <div class="process__step">
+                    <div class="process__step-number">1</div>
+                    <div class="process__step-content">
+                        <h3>Contato Inicial</h3>
+                        <p>Entre em contato conosco pelo formulário, WhatsApp ou telefone. Vamos entender suas necessidades e apresentar a melhor solução.</p>
+                    </div>
+                </div>
+                <div class="process__step">
+                    <div class="process__step-number">2</div>
+                    <div class="process__step-content">
+                        <h3>Análise e Diagnóstico</h3>
+                        <p>Nossa equipe analisa a situação atual da sua empresa e elabora um diagnóstico completo com as melhores estratégias.</p>
+                    </div>
+                </div>
+                <div class="process__step">
+                    <div class="process__step-number">3</div>
+                    <div class="process__step-content">
+                        <h3>Proposta Personalizada</h3>
+                        <p>Apresentamos uma proposta sob medida, transparente e com valores justos, adequada às necessidades do seu negócio.</p>
+                    </div>
+                </div>
+                <div class="process__step">
+                    <div class="process__step-number">4</div>
+                    <div class="process__step-content">
+                        <h3>Parceria de Sucesso</h3>
+                        <p>Iniciamos o trabalho com dedicação total. Sua empresa sempre em dia, com contabilidade completa e suporte contínuo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 6. NÚMEROS / ESTATÍSTICAS ========== -->
+    <section id="numbers" class="numbers section">
+        <div class="container">
+            <div class="numbers__grid" data-animate="fade-up">
+                <div class="number-card">
+                    <div class="number-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                    </div>
+                    <span class="number-card__value" data-count="2500">0</span><span class="number-card__suffix">+</span>
+                    <span class="number-card__label">Clientes Atendidos</span>
+                </div>
+                <div class="number-card">
+                    <div class="number-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <span class="number-card__value" data-count="15000">0</span><span class="number-card__suffix">+</span>
+                    <span class="number-card__label">Obrigações Entregues/Ano</span>
+                </div>
+                <div class="number-card">
+                    <div class="number-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <span class="number-card__value" data-count="25">0</span><span class="number-card__suffix">+</span>
+                    <span class="number-card__label">Anos de Experiência</span>
+                </div>
+                <div class="number-card">
+                    <div class="number-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <span class="number-card__value" data-count="98">0</span><span class="number-card__suffix">%</span>
+                    <span class="number-card__label">Índice de Satisfação</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 7. CTA / CHAMADA PARA AÇÃO ========== -->
+    <section id="cta" class="cta section">
+        <div class="cta__overlay"></div>
+        <div class="container cta__content" data-animate="fade-up">
+            <h2 class="cta__title">Pronto para transformar a contabilidade da sua empresa?</h2>
+            <p class="cta__text">Deixe as preocupações contábeis com quem entende do assunto. Entre em contato agora e descubra como podemos ajudar o seu negócio a crescer com segurança.</p>
+            <div class="cta__actions">
+                <a href="#contact" class="btn btn--white btn--lg">Solicitar Proposta</a>
+                <a href="https://wa.me/5500000000000" class="btn btn--outline-white btn--lg" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 8. DEPOIMENTOS ========== -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Depoimentos</span>
+                <h2 class="section__title">O que nossos clientes dizem</h2>
+                <p class="section__desc">A satisfação dos nossos clientes é o nosso maior patrimônio. Confira alguns depoimentos.</p>
+            </div>
+            <div class="testimonials__slider" data-animate="fade-up">
+                <div class="testimonials__track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="testimonial-card__text">"A Excelência Contábil transformou a gestão financeira da minha empresa. Profissionais competentes, atenciosos e sempre disponíveis. Recomendo a todos!"</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">MR</div>
+                            <div>
+                                <strong>Marcos Rodrigues</strong>
+                                <span>CEO - Tech Solutions Ltda</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="testimonial-card__text">"Desde que migrei para a Excelência Contábil, economizei mais de 30% em impostos com o planejamento tributário. Equipe excepcional e muito profissional."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">AF</div>
+                            <div>
+                                <strong>Ana Ferreira</strong>
+                                <span>Diretora - Ferreira Comércio</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="testimonial-card__text">"Abri minha empresa com o suporte total da Excelência Contábil. Todo o processo foi rápido, transparente e sem burocracia. São parceiros de verdade!"</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">PS</div>
+                            <div>
+                                <strong>Pedro Santos</strong>
+                                <span>Fundador - Santos Consultoria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="testimonial-card__text">"Atendimento impecável e resultados concretos. A equipe é extremamente competente e sempre nos mantém informados sobre todas as obrigações."</p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">CL</div>
+                            <div>
+                                <strong>Carla Lima</strong>
+                                <span>Sócia - Lima & Associados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials__controls">
+                    <button class="testimonials__btn testimonials__btn--prev" id="prevTestimonial" aria-label="Anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="testimonials__dots" id="testimonialDots"></div>
+                    <button class="testimonials__btn testimonials__btn--next" id="nextTestimonial" aria-label="Próximo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 9. PLANOS / PREÇOS ========== -->
+    <section id="plans" class="plans section section--dark">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Nossos Planos</span>
+                <h2 class="section__title">Escolha o plano ideal para sua empresa</h2>
+                <p class="section__desc">Planos flexíveis que se adaptam ao tamanho e às necessidades do seu negócio.</p>
+            </div>
+            <div class="plans__grid" data-animate="fade-up">
+                <div class="plan-card">
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">Essencial</h3>
+                        <p class="plan-card__desc">Para microempreendedores e MEIs</p>
+                    </div>
+                    <div class="plan-card__price">
+                        <span class="plan-card__currency">R$</span>
+                        <span class="plan-card__value">199</span>
+                        <span class="plan-card__period">/mês</span>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Escrituração Contábil
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Apuração de Impostos
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Folha de Pagamento (até 2)
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Obrigações Acessórias
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Suporte por E-mail
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline btn--block">Solicitar Proposta</a>
+                </div>
+                <div class="plan-card plan-card--featured">
+                    <div class="plan-card__badge">Mais Popular</div>
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">Profissional</h3>
+                        <p class="plan-card__desc">Para pequenas e médias empresas</p>
+                    </div>
+                    <div class="plan-card__price">
+                        <span class="plan-card__currency">R$</span>
+                        <span class="plan-card__value">499</span>
+                        <span class="plan-card__period">/mês</span>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tudo do plano Essencial
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Planejamento Tributário
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Folha de Pagamento (até 15)
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Relatórios Gerenciais
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Suporte Prioritário
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Consultoria Mensal
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn--primary btn--block">Solicitar Proposta</a>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">Empresarial</h3>
+                        <p class="plan-card__desc">Para empresas de médio e grande porte</p>
+                    </div>
+                    <div class="plan-card__price">
+                        <span class="plan-card__currency">R$</span>
+                        <span class="plan-card__value">999</span>
+                        <span class="plan-card__period">/mês</span>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Tudo do plano Profissional
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Folha Ilimitada
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Auditoria e Compliance
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Gestão Financeira Completa
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Consultor Dedicado
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                            Suporte 24/7
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline btn--block">Solicitar Proposta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 10. BLOG / NOTÍCIAS ========== -->
+    <section id="blog" class="blog section">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Blog & Notícias</span>
+                <h2 class="section__title">Fique por dentro do mundo contábil</h2>
+                <p class="section__desc">Acompanhe as últimas novidades, dicas e informações sobre contabilidade, impostos e gestão empresarial.</p>
+            </div>
+            <div class="blog__grid" data-animate="fade-up">
+                <article class="blog-card">
+                    <div class="blog-card__image">
+                        <div class="blog-card__image-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 14l2-2 3 3 4-5"/></svg>
+                        </div>
+                        <span class="blog-card__category">Tributário</span>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>20 Fev 2026</span>
+                            <span>5 min de leitura</span>
+                        </div>
+                        <h3 class="blog-card__title">Reforma Tributária 2026: O que muda para sua empresa</h3>
+                        <p class="blog-card__excerpt">Entenda as principais mudanças da reforma tributária e como se preparar para os novos cenários fiscais que impactarão o seu negócio.</p>
+                        <a href="#" class="blog-card__link">Ler mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card__image">
+                        <div class="blog-card__image-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 14l2-2 3 3 4-5"/></svg>
+                        </div>
+                        <span class="blog-card__category">Gestão</span>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>15 Fev 2026</span>
+                            <span>4 min de leitura</span>
+                        </div>
+                        <h3 class="blog-card__title">5 dicas para organizar as finanças da sua empresa</h3>
+                        <p class="blog-card__excerpt">Descubra estratégias práticas para manter o controle financeiro do seu negócio e garantir uma gestão mais eficiente e lucrativa.</p>
+                        <a href="#" class="blog-card__link">Ler mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card__image">
+                        <div class="blog-card__image-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 14l2-2 3 3 4-5"/></svg>
+                        </div>
+                        <span class="blog-card__category">Trabalhista</span>
+                    </div>
+                    <div class="blog-card__content">
+                        <div class="blog-card__meta">
+                            <span>10 Fev 2026</span>
+                            <span>6 min de leitura</span>
+                        </div>
+                        <h3 class="blog-card__title">eSocial 2026: Novas obrigações e prazos atualizados</h3>
+                        <p class="blog-card__excerpt">Confira as atualizações do eSocial para 2026 e saiba como manter sua empresa em conformidade com as novas exigências trabalhistas.</p>
+                        <a href="#" class="blog-card__link">Ler mais <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 11. FAQ ========== -->
+    <section id="faq" class="faq section section--light">
+        <div class="container">
+            <div class="faq__grid">
+                <div class="faq__info" data-animate="fade-right">
+                    <span class="section__label">Perguntas Frequentes</span>
+                    <h2 class="section__title">Tire suas dúvidas</h2>
+                    <p>Reunimos as perguntas mais comuns dos nossos clientes. Se não encontrar a resposta que procura, entre em contato conosco.</p>
+                    <a href="#contact" class="btn btn--primary">Fale Conosco</a>
+                </div>
+                <div class="faq__list" data-animate="fade-left">
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Quanto tempo leva para abrir minha empresa?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>O prazo médio para abertura de empresa é de 7 a 15 dias úteis, dependendo do tipo de empresa, do estado e da complexidade do processo. Cuidamos de toda a burocracia para que você possa focar no seu negócio.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Quais documentos são necessários para abrir uma empresa?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Geralmente são necessários: RG, CPF, comprovante de residência, certidão de casamento (se aplicável) e comprovante do endereço comercial. Nossa equipe orienta sobre documentos específicos para cada caso.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Posso trocar de contador a qualquer momento?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Sim! A troca de contador pode ser feita a qualquer momento. Nós cuidamos de todo o processo de transição, solicitando as informações do contador anterior e garantindo que nenhuma obrigação fique pendente.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Qual o melhor regime tributário para minha empresa?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Depende do faturamento, atividade e estrutura da empresa. Realizamos uma análise detalhada para recomendar o regime mais vantajoso entre Simples Nacional, Lucro Presumido ou Lucro Real.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Vocês atendem empresas de outros estados?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Sim! Com nossa estrutura digital, atendemos empresas de todo o Brasil. Toda comunicação e troca de documentos é feita de forma online, com a mesma qualidade e agilidade do atendimento presencial.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Como funciona o atendimento digital?</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Utilizamos plataformas digitais seguras para troca de documentos, comunicação e acompanhamento em tempo real. Você tem acesso a dashboards, relatórios e pode falar com nosso time por chat, e-mail ou videochamada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 12. NEWSLETTER ========== -->
+    <section id="newsletter" class="newsletter section">
+        <div class="container">
+            <div class="newsletter__content" data-animate="fade-up">
+                <div class="newsletter__text">
+                    <span class="section__label">Newsletter</span>
+                    <h2 class="section__title">Receba conteúdos exclusivos</h2>
+                    <p>Cadastre-se e receba em primeira mão dicas, novidades e informações importantes sobre contabilidade e gestão empresarial.</p>
+                </div>
+                <form class="newsletter__form" id="newsletterForm">
+                    <div class="newsletter__input-group">
+                        <input type="email" placeholder="Seu melhor e-mail" required class="newsletter__input">
+                        <button type="submit" class="btn btn--primary">Cadastrar</button>
+                    </div>
+                    <p class="newsletter__disclaimer">Respeitamos sua privacidade. Você pode cancelar a inscrição a qualquer momento.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 13. CONTATO ========== -->
+    <section id="contact" class="contact section section--dark">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__label">Contato</span>
+                <h2 class="section__title">Fale com nossa equipe</h2>
+                <p class="section__desc">Estamos prontos para atender você. Preencha o formulário ou entre em contato pelos nossos canais.</p>
+            </div>
+            <div class="contact__grid" data-animate="fade-up">
+                <div class="contact__info">
+                    <div class="contact__info-card">
+                        <div class="contact__info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Av. Paulista, 1000 - Sala 1501<br>Bela Vista, São Paulo - SP<br>CEP: 01310-100</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-card">
+                        <div class="contact__info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 3000-0000<br>(11) 9 8000-0000</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-card">
+                        <div class="contact__info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@excelenciacontabil.com.br<br>comercial@excelenciacontabil.com.br</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-card">
+                        <div class="contact__info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>Segunda a Sexta: 8h às 18h<br>Sábado: 9h às 13h</p>
+                        </div>
+                    </div>
+                    <div class="contact__socials">
+                        <a href="#" class="contact__social" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" class="contact__social" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="#" class="contact__social" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+                        </a>
+                        <a href="#" class="contact__social" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact__form" id="contactForm">
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+                        </div>
+                        <div class="form__group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="phone">Telefone *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(00) 0 0000-0000">
+                        </div>
+                        <div class="form__group">
+                            <label for="company">Empresa</label>
+                            <input type="text" id="company" name="company" placeholder="Nome da sua empresa">
+                        </div>
+                    </div>
+                    <div class="form__group">
+                        <label for="subject">Assunto *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecione o assunto</option>
+                            <option value="abertura">Abertura de Empresa</option>
+                            <option value="troca">Trocar de Contador</option>
+                            <option value="consultoria">Consultoria Tributária</option>
+                            <option value="departamento">Departamento Pessoal</option>
+                            <option value="fiscal">Assessoria Fiscal</option>
+                            <option value="outros">Outros Assuntos</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="message">Mensagem *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Conte-nos como podemos ajudar..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg btn--block">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 14. MAPA ========== -->
+    <section id="map" class="map">
+        <div class="map__placeholder">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p>Av. Paulista, 1000 - Sala 1501, Bela Vista, São Paulo - SP</p>
+            <span>Mapa interativo disponível em breve</span>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#hero" class="logo logo--footer">
+                        <span class="logo__icon">
+                            <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+                                <rect x="2" y="2" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 28V12h4l4 8 4-8h4v16h-4V19l-4 7-4-7v9h-4z" fill="currentColor"/>
+                            </svg>
+                        </span>
+                        <div class="logo__text">
+                            <span class="logo__name">Excelência</span>
+                            <span class="logo__sub">Contábil</span>
+                        </div>
+                    </a>
+                    <p class="footer__desc">Escritório de contabilidade com mais de 25 anos de experiência, oferecendo soluções completas e personalizadas para empresas de todos os portes.</p>
+                    <div class="footer__socials">
+                        <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg></a>
+                        <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#why-us">Diferenciais</a></li>
+                        <li><a href="#process">Como Funciona</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#services">Assessoria Contábil</a></li>
+                        <li><a href="#services">Consultoria Tributária</a></li>
+                        <li><a href="#services">Departamento Pessoal</a></li>
+                        <li><a href="#services">Assessoria Fiscal</a></li>
+                        <li><a href="#services">Abertura de Empresas</a></li>
+                        <li><a href="#services">Gestão Financeira</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Av. Paulista, 1000 - Sala 1501
+                        </li>
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                            (11) 3000-0000
+                        </li>
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            contato@excelenciacontabil.com.br
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Excelência Contábil. Todos os direitos reservados.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== WHATSAPP FLUTUANTE ========== -->
+    <a href="https://wa.me/5500000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- ========== BOTÃO VOLTAR AO TOPO ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
